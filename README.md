@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Yamini Mishra 👋
+BCA Student  
 
-<!--
-**yaminimishra08/yaminimishra08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently pursuing BCA with a focus on web development and building practical coding skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Education
+Bachelor of Computer Applications (BCA)  
+Don Bosco Institute of Technology  
+Affiliated to IPU  
+2025 – Present  
+
+---
+
+### 🛠️ Skills
+HTML • CSS • Java (Basic) • JavaScript (Learning)
+
+---
+
+### 📂 Work
+- Web development practice projects
